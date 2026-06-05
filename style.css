@@ -1,0 +1,176 @@
+/* Reset and Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #000;
+    padding: 40px 20px;
+}
+
+/* Main Container */
+.invoice-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Styles */
+.invoice-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.logo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo-img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.brand-name {
+    font-size: 2.5rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: #3b3b3b;
+}
+
+.brand-highlight {
+    color: #79abc9; /* Matches the light blue "kids" text */
+}
+
+.details-section {
+    text-align: right;
+}
+
+.invoice-title {
+    font-size: 3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.invoice-meta p {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+/* Billing Section Styles */
+.billing-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.bill-box {
+    flex: 1;
+    border: 2px solid #000;
+}
+
+.bill-header {
+    background-color: #b9d5e5; /* Light blue header */
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 2px solid #000;
+}
+
+.bill-content {
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 1.1rem;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Table Styles */
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0;
+    border: 2px solid #000;
+}
+
+.invoice-table th, 
+.invoice-table td {
+    border: 2px solid #000;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 1.1rem;
+}
+
+.invoice-table th {
+    background-color: #b9d5e5; /* Light blue header */
+    font-weight: bold;
+}
+
+.empty-row td {
+    height: 50px; /* Forces height for empty rows */
+}
+
+/* Totals Section Styles */
+.totals-section {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -2px; /* Pulls it up to overlap the table border */
+}
+
+.totals-container {
+    width: 40%;
+    border-left: 2px solid #000;
+    border-right: 2px solid #000;
+    border-bottom: 2px solid #000;
+}
+
+.totals-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 10px;
+}
+
+.totals-row:not(:last-child) {
+    border-bottom: 2px solid #000;
+}
+
+.total-due {
+    background-color: #b9d5e5;
+    font-size: 1.2rem;
+}
+
+.totals-label {
+    text-align: right;
+    flex: 1;
+    padding-right: 15px;
+}
+
+.totals-value {
+    width: 120px;
+    text-align: center;
+}
+
+/* Footer Styles */
+.invoice-footer {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.invoice-footer hr {
+    border: none;
+    border-top: 2px solid #000;
+    margin-bottom: 20px;
+}
