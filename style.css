@@ -12,6 +12,22 @@ body {
     padding: 40px 20px;
 }
 
+.home-button {
+    display: block;
+    max-width: 800px;
+    margin: 0 auto 18px;
+    color: #3b3b3b;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.home-button:hover,
+.home-button:focus-visible {
+    color: #79abc9;
+    text-decoration: underline;
+}
+
 /* Main Container */
 .invoice-container {
     max-width: 800px;
